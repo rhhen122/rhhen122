@@ -4,9 +4,9 @@
 
 # Roky Henderson
 
-**Full-Stack Developer | Java Enthusiast**
+**Full-Stack Developer | Java Enthusiast | AI-Powered Development**
 
-Building quality software. Java, PHP, modern web tech.
+Building quality software. Java, PHP, modern web tech. Powered by [OpenClaw](https://openclaw.ai).
 
 [![Website](https://img.shields.io/badge/website-roky.rhhen.xyz-0d1117?style=flat-square&logo=globe)](https://roky.rhhen.xyz)
 [![GitHub](https://img.shields.io/badge/github-@rhhen122-0d1117?style=flat-square&logo=github)](https://github.com/rhhen122)
@@ -40,8 +40,21 @@ Building quality software. Java, PHP, modern web tech.
 
 ---
 
+## 🔧 Open Source Stack
+
+I build on the shoulders of amazing open source projects:
+
+- **[jsoup](https://jsoup.org/)** — HTML parsing and web scraping
+- **[Gson](https://github.com/google/gson)** — JSON serialization for Java
+- **[Packer.nvim](https://github.com/wbthomason/packer.nvim)** — Plugin manager for Neovim
+- **[Chokidar](https://github.com/paulmillr/chokidar)** — File system watcher
+- **[WebSockets](https://github.com/websockets/ws)** — Real-time communication
+- **[Marked.js](https://marked.js.org/)** — Markdown parser
+
+---
+
 ## 💼 About
 
-Passionate about clean code and efficient solutions. Experienced with multithreading, algorithms, and full-stack development. Freelancer focused on quality delivery.
+Passionate about clean code and efficient solutions. Experienced with multithreading, algorithms, and full-stack development. Leveraging AI and automation tools like [OpenClaw](https://openclaw.ai) to accelerate development. Freelancer focused on quality delivery.
 
 **OS**: FreeBSD · Arch Linux · Debian
