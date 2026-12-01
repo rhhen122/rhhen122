@@ -81,6 +81,20 @@ I build on the shoulders of amazing open source projects:
 
 ---
 
+## 📊 Language Usage
+
+```
+Java       ████████████████████████░░  64.8%  (57 files)
+Lua        ██████░░░░░░░░░░░░░░░░░░░░  20.5%  (18 files)
+JavaScript ██░░░░░░░░░░░░░░░░░░░░░░░░   8.0%  (7 files)
+HTML       ░░░░░░░░░░░░░░░░░░░░░░░░░░   5.7%  (5 files)
+CSS        ░░░░░░░░░░░░░░░░░░░░░░░░░░   1.1%  (1 file)
+```
+
+**Total: 88 files across public projects**
+
+---
+
 ## 💼 About
 
 Passionate about clean code and efficient solutions. Experienced with multithreading, algorithms, and full-stack development. Leveraging AI and automation tools like [OpenClaw](https://openclaw.ai) to accelerate development. Freelancer focused on quality delivery.
