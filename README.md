@@ -6,7 +6,7 @@
 
 **Full-Stack Developer | Java Enthusiast | AI-Powered Development**
 
-Building quality software. Java, PHP, modern web tech. Powered by [OpenClaw](https://openclaw.ai).
+Building quality software. Java, PHP, modern web tech. Assisted by [OpenClaw](https://openclaw.ai) and Claude.
 
 [![Website](https://img.shields.io/badge/website-roky.rhhen.xyz-0d1117?style=flat-square&logo=globe)](https://roky.rhhen.xyz)
 [![GitHub](https://img.shields.io/badge/github-@rhhen122-0d1117?style=flat-square&logo=github)](https://github.com/rhhen122)
