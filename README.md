@@ -31,12 +31,40 @@ Building quality software. Java, PHP, modern web tech. Powered by [OpenClaw](htt
 
 ## ⭐ Featured Projects
 
-| Project | Description |
-|---------|-------------|
-| [**netSearch**](https://github.com/rhhen122/netSearch) | Multithreaded Java web crawler with Swing GUI |
-| [**GlassBishop**](https://github.com/rhhen122/GlassBishop) | Chess position evaluation engine |
-| [**minipad**](https://github.com/rhhen122/minipad) | Lightweight browser-based text editor |
-| [**rhhenvim**](https://github.com/rhhen122/rhhenvim) | Neovim distribution with Lua config |
+<table>
+  <tr>
+    <td width="50%">
+      <h3>🔍 <a href="https://github.com/rhhen122/netSearch">netSearch</a></h3>
+      <p><strong>Java Web Crawler</strong></p>
+      <p>Multithreaded crawler with Swing GUI. Fast, efficient, concurrent.</p>
+      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+      <img src="https://img.shields.io/badge/Threading-important?style=flat-square" />
+    </td>
+    <td width="50%">
+      <h3>♟️ <a href="https://github.com/rhhen122/GlassBishop">GlassBishop</a></h3>
+      <p><strong>Chess Engine</strong></p>
+      <p>Position evaluation with advanced heuristics and search.</p>
+      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+      <img src="https://img.shields.io/badge/Algorithm-blueviolet?style=flat-square" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3>✏️ <a href="https://github.com/rhhen122/minipad">minipad</a></h3>
+      <p><strong>Text Editor</strong></p>
+      <p>Lightweight, fast, zero bloat. Pure vanilla JS.</p>
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+      <img src="https://img.shields.io/badge/UI-lightgrey?style=flat-square" />
+    </td>
+    <td width="50%">
+      <h3>🎨 <a href="https://github.com/rhhen122/rhhenvim">rhhenvim</a></h3>
+      <p><strong>Neovim Config</strong></p>
+      <p>Modern distribution. Packer, Lua, optimized.</p>
+      <img src="https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white" />
+      <img src="https://img.shields.io/badge/Neovim-57A143?style=flat-square&logo=neovim&logoColor=white" />
+    </td>
+  </tr>
+</table>
 
 ---
 
